@@ -1,0 +1,20 @@
+import { Admin, Resource} from 'react-admin';
+import jsonServerProvider from 'ra-data-json-server';
+import { EmployeesList } from './employees/EmployeesList';
+import { EmployeeCreate } from './employees/EmployeeCreate';
+import { EmployeeEdit } from './employees/EmployeeEdit';
+import { EmployeeShow } from './employees/EmployeeShow';
+
+const dataProvider = jsonServerProvider('http://localhost:3002');
+
+export const App = () => (
+  <Admin dataProvider={dataProvider}>
+    <Resource 
+      name="employees" 
+      list={EmployeesList} 
+      create={EmployeeCreate} 
+      edit={EmployeeEdit} 
+      show={EmployeeShow} 
+    />
+  </Admin>
+);

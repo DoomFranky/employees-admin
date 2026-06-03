@@ -1,0 +1,48 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "prenom": "Alice Martin",
+      "Email": "alice@company.com",
+      "departement": "Informatique",
+      "Salaire": "2800€",
+      "actif": "Oui"
+    },
+    {
+      "id": "2",
+      "prenom": "Bob Dupont",
+      "Email": "bod@company.com",
+      "departement": "Marketing",
+      "Salaire": "2500€",
+      "actif": "Oui"
+    },
+    {
+      "id": "3",
+      "prenom": "Clara Nguyen",
+      "Email": "clara@company.com",
+      "departement": "RH",
+      "Salaire": "2600€",
+      "actif": "Non"
+    },
+    {
+      "actif": true,
+      "prenom": "Raoul Randy",
+      "Email": "randy@gmail.com",
+      "departement": "Informatique",
+      "Salaire": 2998,
+      "id": "S79BPe1"
+    }
+  ],
+  "stagiaire": [
+    {
+        "id":1,
+        "firstname":"Patrick",
+        "lastname":"James",
+        "lieu":"Antananarivo",
+        "departmanent":"Informatique",
+        "isPayed": true,
+        "salary": "2600€",
+        "supervisorId": "1"
+    }
+  ]
+}
