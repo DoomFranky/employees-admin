@@ -10,7 +10,7 @@ import {
 } from 'react-admin';
 
 const validateRequired = required("Ce champ est obligatoire");
-const validateSalary = [required(), minValue(1500, "Le salaire minimum est de 1500 €")];
+const validateSalary = [required(), minValue(1500, "Le salary minimum est de 1500 €")];
 
 export const EmployeeCreate = () => (
   <Create redirect="list">
@@ -23,7 +23,7 @@ export const EmployeeCreate = () => (
         { id: 'RH', name: 'RH' },
         { id: 'Finance', name: 'Finance' },
       ]} />
-      <NumberInput source="Salaire" label="Salaire" validate={validateSalary} />
+      <NumberInput source="salary" label="salary" validate={validateSalary} />
       <BooleanInput source="actif" label="actif" />
     </SimpleForm>
   </Create>

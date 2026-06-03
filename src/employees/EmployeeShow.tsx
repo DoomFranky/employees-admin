@@ -23,8 +23,8 @@ export const EmployeeShow = () => (
       <TextField source="Email" />
       <TextField source="departement" label="departement" />
       <NumberField 
-        source="Salaire" 
-        label="Salaire"
+        source="salary" 
+        label="salary"
       />
       <BooleanField source="actif" label="actif" />
     </SimpleShowLayout>
