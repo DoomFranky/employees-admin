@@ -5,31 +5,31 @@
       "prenom": "Alice Martin",
       "Email": "alice@company.com",
       "departement": "Informatique",
-      "Salaire": "2800€",
-      "actif": "Oui"
+      "salary": "2800€",
+      "actif": true
     },
     {
       "id": "2",
       "prenom": "Bob Dupont",
       "Email": "bod@company.com",
       "departement": "Marketing",
-      "Salaire": "2500€",
-      "actif": "Oui"
+      "salary": "2500€",
+      "actif": true
     },
     {
       "id": "3",
       "prenom": "Clara Nguyen",
       "Email": "clara@company.com",
       "departement": "RH",
-      "Salaire": "2600€",
-      "actif": "Non"
+      "salary": "2600€",
+      "actif": false
     },
     {
       "actif": true,
       "prenom": "Raoul Randy",
       "Email": "randy@gmail.com",
       "departement": "Informatique",
-      "Salaire": 2998,
+      "salary": 2998,
       "id": "S79BPe1"
     }
   ],
