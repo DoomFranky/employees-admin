@@ -23,8 +23,9 @@ const employeeFilters = [
 export const EmployeesList = () => (
   <List filters={employeeFilters} perPage={5}>
     <Datagrid rowClick="show">
-      <TextField source="prenom" />
-      <TextField source="Email" />
+      <TextField source="firstname" />
+      <TextField source="lastname" />
+      <TextField source="email" />
       <TextField source="departement" label="departement" />
       <NumberField 
         source="salary" 

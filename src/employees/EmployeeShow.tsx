@@ -19,8 +19,9 @@ const ShowActions = () => (
 export const EmployeeShow = () => (
   <Show actions={<ShowActions />}>
     <SimpleShowLayout>
-      <TextField source="prenom" />
-      <TextField source="Email" />
+      <TextField source="firstname" />
+      <TextField source="lastname" />
+      <TextField source="email" />
       <TextField source="departement" label="departement" />
       <NumberField 
         source="salary" 

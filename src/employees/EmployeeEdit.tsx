@@ -15,14 +15,15 @@ const validateSalary = [required(), minValue(1500, "Le salary minimum est de 150
 
 const EmployeeTitle = () => {
   const record = useRecordContext();
-  return record ? <span>Modifier : {record.prenom} </span> : null;
+  return record ? <span>Modifier : {record.firstname} </span> : null;
 };
 
 export const EmployeeEdit = () => (
   <Edit title={<EmployeeTitle />}>
     <SimpleForm>
-      <TextInput source="prenom" label="prenom" validate={validateRequired} />
-      <TextInput source="Email" label="Email" type="email" validate={validateRequired} />
+      <TextInput source="firstname" label="firstname" validate={validateRequired} />
+      <TextInput source="lastname" label="lastname" validate={validateRequired} />
+      <TextInput source="email" label="email" type="email" validate={validateRequired} />
       <SelectInput source="departement" label="departement" validate={validateRequired} choices={[
         { id: 'Informatique', name: 'Informatique' },
         { id: 'Marketing', name: 'Marketing' },

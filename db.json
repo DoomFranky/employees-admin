@@ -2,32 +2,36 @@
   "employees": [
     {
       "id": "1",
-      "prenom": "Alice Martin",
-      "Email": "alice@company.com",
+      "firstname": "Alice",
+      "lastname": "Martin",
+      "email": "alice@company.com",
       "departement": "Informatique",
       "salary": "2800€",
       "actif": true
     },
     {
       "id": "2",
-      "prenom": "Bob Dupont",
-      "Email": "bod@company.com",
+      "firstname": "Bob",
+      "lastname": "Dupont",
+      "email": "bod@company.com",
       "departement": "Marketing",
       "salary": "2500€",
       "actif": true
     },
     {
       "id": "3",
-      "prenom": "Clara Nguyen",
-      "Email": "clara@company.com",
+      "firstname": "Clara",
+      "lastname": "Nguyen",
+      "email": "clara@company.com",
       "departement": "RH",
       "salary": "2600€",
       "actif": false
     },
     {
       "actif": true,
-      "prenom": "Raoul Randy",
-      "Email": "randy@gmail.com",
+      "firstname": "Randy",
+      "lastname": "Raoul",
+      "email": "randy@gmail.com",
       "departement": "Informatique",
       "salary": 2998,
       "id": "S79BPe1"

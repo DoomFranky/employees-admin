@@ -15,8 +15,9 @@ const validateSalary = [required(), minValue(1500, "Le salary minimum est de 150
 export const EmployeeCreate = () => (
   <Create redirect="list">
     <SimpleForm defaultValues={{ actif: true }}>
-      <TextInput source="prenom" label="prenom" validate={validateRequired} />
-      <TextInput source="Email" label="Email" type="email" validate={validateRequired} />
+      <TextInput source="firstname" label="firstname" validate={validateRequired} />
+      <TextInput source="lastname" label="lastname" validate={validateRequired} />
+      <TextInput source="email" label="email" type="email" validate={validateRequired} />
       <SelectInput source="departement" label="departement" validate={validateRequired} choices={[
         { id: 'Informatique', name: 'Informatique' },
         { id: 'Marketing', name: 'Marketing' },
